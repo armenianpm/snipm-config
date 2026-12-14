@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "issuedAt": "2026-12-14T21:29:56.214Z",
+  "minExtensionVersion": "0.1.0",
+  "killSwitch": {
+    "global": false,
+    "fingerprints": [],
+    "features": []
+  },
+  "guard": {
+    "minSearchIntervalMs": 4000,
+    "minSearchIntervalFloorMs": 2500,
+    "searchesPerHourWarn": 800,
+    "searchesPerHourSoftBan": 1000,
+    "searchesPerDayWarn": 1500,
+    "buysPerHourWarn": 30
+  },
+  "eaErrors": {
+    "401": "relogin",
+    "429": "cooldown",
+    "458": "captcha",
+    "494": "hardStop",
+    "512": "hardStop",
+    "521": "hardStop"
+  },
+  "priceSources": {
+    "futgg": {
+      "enabled": true,
+      "baseUrl": "https://r2.fut.gg",
+      "year": "27",
+      "decoderVersion": 2
+    },
+    "futbin": {
+      "enabled": true,
+      "baseUrl": "https://www.futbin.org",
+      "year": "27",
+      "decoderVersion": 1,
+      "maxBatch": 40
+    }
+  },
+  "pricing": {
+    "staleAfterMs": 1800000,
+    "blockBackoffMs": 1800000
+  },
+  "banners": []
+}
