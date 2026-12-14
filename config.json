@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "issuedAt": "2026-12-14T21:34:12.531Z",
+  "issuedAt": "2026-12-14T22:30:16.862Z",
   "minExtensionVersion": "0.1.0",
   "killSwitch": {
     "global": false,
@@ -42,5 +42,11 @@
     "staleAfterMs": 1800000,
     "blockBackoffMs": 1800000
   },
-  "banners": []
+  "banners": [],
+  "ea": {
+    "knownFingerprints": [
+      "9b9fe518f2be32c2c241e03024ccd09d160aad984a8974a778380c7feb678d08"
+    ],
+    "names": {}
+  }
 }
